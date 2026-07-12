@@ -1,0 +1,2 @@
+# sevenkpop
+hidup kpop
